@@ -127,14 +127,17 @@ Teaching is something I enjoy, and I'm fortunate to have taught the Deep Learnin
 :::
 
 ::: {#health .content-section}
-<div class="section-header">
+<div class="section-header health-header">
+<div class="health-logos">
 <img src="images/nhs.png" class="section-header-img nhs-logo" alt="NHS">
-<span class="section-header-role">AI for Health</span>
+<img src="images/dhsc.png" class="section-header-img dhsc-logo" alt="Department of Health and Social Care">
+</div>
+<span class="section-header-role">AI Advisor to the Permanent Secretary of the Department of Health and Social Care</span>
 </div>
 
 ---
 
-Ensuring the public has access to the best possible healthcare through the NHS is a key objective of mine. I actively work towards this goal by pursuing advancements in AI for healthcare, rigorously validating their clinical utility, and working to position the NHS to maximise its chances of adopting these technological advances for public benefit.
+I am AI Advisor to the Permanent Secretary of the Department of Health and Social Care. Ensuring the public has access to the best possible healthcare through the NHS is a key objective of mine. I actively work towards this goal by pursuing advancements in AI for healthcare, rigorously validating their clinical utility, and working to position the NHS to maximise its chances of adopting these technological advances for public benefit.
 
 In May 2026 I was commissioned by the Permanent Secretary of the Department of Health and Social Care to conduct an independent review of the NHS's AI preparedness. Given current and forecast AI capabilities, the review examines the main blockers to ensuring that the National Health Service maximally benefits from this technology and will provide a series of recommendations.
 
